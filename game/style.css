@@ -1,0 +1,18 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #04060f;
+  overflow: hidden;
+}
+#wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+canvas {
+  display: block;
+  background: #070b1d;
+  box-shadow: 0 0 60px rgba(55, 230, 255, 0.12);
+}
